@@ -8,7 +8,7 @@ export default function App() {
     <SafeAreaProvider>
       <AppProvider>
         <RootNavigator />
-        <StatusBar style="dark" />
+        <StatusBar style="light" />
       </AppProvider>
     </SafeAreaProvider>
   );
